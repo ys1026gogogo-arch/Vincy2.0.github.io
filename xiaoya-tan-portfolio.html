@@ -45,7 +45,7 @@ const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
 const set=(s,en,zh)=>{const e=$(s);if(e)e.innerHTML=lang==='zh'?zh:en};
 const text=(s,en,zh)=>{const e=$(s);if(e)e.textContent=lang==='zh'?zh:en};
 let lang=localStorage.getItem('xiaoya-language')||'en';
-function render(){document.documentElement.lang=lang==='zh'?'zh-CN':'en';const b=$('.lang-toggle');if(b){b.textContent=lang==='zh'?'EN':'中文 ↔ EN';b.setAttribute('aria-label',lang==='zh'?'Switch to English':'切换语言 / Switch language')}
+function render(){document.documentElement.lang=lang==='zh'?'zh-CN':'en';const b=$('.lang-toggle');if(b){b.textContent='中文 ↔ EN';b.setAttribute('aria-label',lang==='zh'?'Switch to English':'切换语言 / Switch language')}
 set('h1','Ideas with<br><em>intention.</em>','让创意<br><em>有的放矢</em>');
 text('.intro',"I'm Xiaoya, an MSc Marketing student at the University of Hong Kong. I connect audience insight, thoughtful storytelling, and creative execution to make communication more meaningful.","我是小雅，目前就读于香港大学市场营销理学硕士项目。我善于结合受众洞察、内容叙事与创意执行，让传播更有意义。");
 text('.button[href="#work"]','Explore my work ↘','浏览我的作品 ↘');text('.text-link','Get in touch','联系我');text('.availability','● OPEN TO OPPORTUNITIES','● 欢迎交流与合作');text('.eyebrow','Marketing · Content · Creative Strategy','市场营销 · 内容运营 · 创意策略');set('.portrait-tag','CURIOUS BY NATURE<br>STRATEGIC BY DESIGN','始于好奇<br>成于策略');text('.side-note','HONG KONG · WUHAN · BEIJING','香港 · 武汉 · 北京');
